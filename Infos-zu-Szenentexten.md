@@ -8,8 +8,7 @@
 **ABTRITT** 
 - tritt ab
 - ab
-- geht ab 
-- 
+- geht ab
 
 ## Ausdrücke für gerichtete Rede an ANDERE Figuren
 - zu x
