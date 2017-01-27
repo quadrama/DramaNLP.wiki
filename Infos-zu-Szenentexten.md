@@ -25,3 +25,7 @@
 
 (Steht meist in Klammern Mitten in der Figurenrede. Ab dieser Stelle gilt die Rede nicht mehr für alle anwesenden, sondern nur noch für X. Dies ist so lange der Fall, wie in Sätzen "Du", "Ihr" oder "Sie" vorkommt. Das ist heuristisch vllt eine okaye Annäherung. **CoRef!!!**. Sobald diese Pronomen nicht mehr auftauchen, GI die Rede wieder für alle. Im Falle der Rede an sich selbst ist das zu prüfen).
 
+
+## Unter Akt/Szenenangabe
+
+- die Vorherigen (meint alle Figuren aus letzter Szene sind auch hier anwesend)
