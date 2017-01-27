@@ -10,12 +10,14 @@
 - ab
 - geht ab
 
-## Ausdrücke für gerichtete Rede an ANDERE Figuren
+## Ausdrücke für gerichtete Rede (teilöffentliches Wissen)
+
+**An andere Figuren**
 - zu x
 - an X
 - leise zu x
 
-## Ausdrücke für gerichtete Rede an sich selbst
+** An sich selbst**
 
 - leise
 - flüsternd 
