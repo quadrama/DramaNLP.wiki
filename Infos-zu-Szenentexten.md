@@ -1,14 +1,26 @@
-Konventionalisierte Ausdrücke für Auftritt und Abtritt eine Figur 
+## Konventionalisierte Ausdrücke für Auftritt und Abtritt eine Figur 
 
-AUFTRITT VON FIGUR X
-
+**AUFTRITT VON FIGUR X**
 - tritt auf
 - tritt herein
 - tritt ein
 
-ABTRITT 
-
+**ABTRITT** 
 - tritt ab
 - ab
 - geht ab 
 - 
+
+## Ausdrücke für gerichtete Rede an ANDERE Figuren
+- zu x
+- an X
+- leise zu x
+
+## Ausdrücke für gerichtete Rede an sich selbst
+
+- leise
+- flüsternd 
+- zu sich selbst
+
+(Steht meist in Klammern Mitten in der Figurenrede. Ab dieser Stelle gilt die Rede nicht mehr für alle anwesenden, sondern nur noch für X. Dies ist so lange der Fall, wie in Sätzen "Du", "Ihr" oder "Sie" vorkommt. Das ist heuristisch vllt eine okaye Annäherung. **CoRef!!!**. Sobald diese Pronomen nicht mehr auftauchen, GI die Rede wieder für alle.
+
