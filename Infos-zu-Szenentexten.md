@@ -10,7 +10,7 @@
 - ab
 - geht ab
 
-## Ausdrücke für gerichtete Rede (teilöffentliches Wissen)
+## Konv. Ausdrücke für gerichtete Rede (teilöffentliches Wissen)
 
 **An andere Figuren**
 - zu x
@@ -24,6 +24,13 @@
 - zu sich selbst
 
 (Steht meist in Klammern Mitten in der Figurenrede. Ab dieser Stelle gilt die Rede nicht mehr für alle anwesenden, sondern nur noch für X. Dies ist so lange der Fall, wie in Sätzen "Du", "Ihr" oder "Sie" vorkommt. Das ist heuristisch vllt eine okaye Annäherung. **CoRef!!!**. Sobald diese Pronomen nicht mehr auftauchen, GI die Rede wieder für alle. Im Falle der Rede an sich selbst ist das zu prüfen).
+
+## Konv. Ausdrücke für Eigenschaft einer Figur oder Ihrer Rede
+
+- ?
+- ?
+
+(Formal: Adjektiv/Adverb zu Beginn der Fig.-Rede in Klammern. Kann aber auch später auftauchen)
 
 
 ## Unter Akt/Szenenangabe
