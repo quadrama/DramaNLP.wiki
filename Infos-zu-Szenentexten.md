@@ -21,7 +21,9 @@
 
 - leise
 - flüsternd 
+- zu sich
 - zu sich selbst
+- für sich 
 - (in Klammern, kursiv: "X versteckt" sich = kann alle hören, wird nicht gehört/gesehen. X kann Name, aber auch Pronominen sein, wen m in Rede der Figur, die sich verstecken wird)
 
 (Steht meist in Klammern Mitten in der Figurenrede. Ab dieser Stelle gilt die Rede nicht mehr für alle anwesenden, sondern nur noch für X. Dies ist so lange der Fall, wie in Sätzen "Du", "Ihr" oder "Sie" vorkommt. Das ist heuristisch vllt eine okaye Annäherung. **CoRef!!!**. Sobald diese Pronomen nicht mehr auftauchen, GI die Rede wieder für alle. Im Falle der Rede an sich selbst ist das zu prüfen).
